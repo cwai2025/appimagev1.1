@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Planos de Cámara",
+  "description": "Sube una imagen de referencia para generar automáticamente un conjunto completo de planos de cámara desde diferentes ángulos: plano general, plano medio, primer plano, plano lateral, plano cenital y plano trasero.",
+  "requestFramePermissions": []
+}
